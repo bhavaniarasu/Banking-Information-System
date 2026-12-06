@@ -1,2 +1,57 @@
-# Banking-Information-System
-Core Java Internship Project - Banking Information System using Java Swing.
+# Banking Information System
+
+## Project Overview
+The Banking Information System is a Core Java internship project developed using Java Swing. It provides a simple graphical user interface to perform basic banking operations.
+
+## Technologies Used
+- Java
+- Java Swing
+- AWT
+- File Handling
+
+## Features
+- User Registration
+- Secure Login
+- Unique Account Number Generation
+- View Account Details
+- Deposit Money
+- Withdraw Money
+- Fund Transfer
+- Transaction History
+- Initial Deposit Management
+- Data Storage Using Text Files
+
+## Project Structure
+- `Account.java` – Stores account information.
+- `Bank.java` – Handles banking operations.
+- `Transaction.java` – Manages transaction details.
+- `LoginFrame.java` – Login interface.
+- `RegisterFrame.java` – Account registration interface.
+- `DashboardFrame.java` – Main dashboard.
+- `AccountDetailsFrame.java` – Account details interface.
+- `DepositFrame.java` – Deposit operation.
+- `WithdrawFrame.java` – Withdrawal operation.
+- `FundTransferFrame.java` – Fund transfer operation.
+- `TransactionHistoryFrame.java` – Transaction history interface.
+
+## How to Run
+1. Install Java JDK 8 or later.
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
+4. Compile the Java files:
+   `javac *.java`
+5. Run the application:
+   `java LoginFrame`
+
+## Data Storage
+Account information and transaction history are stored locally using text files:
+- `accounts.txt`
+- `transactions.txt`
+
+These files are generated locally when the application runs. They are excluded from GitHub using `.gitignore`.
+
+## Project Type
+Core Java Internship Project
+
+## Author
+Bhavani A
