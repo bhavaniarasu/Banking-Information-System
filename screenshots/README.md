@@ -10,3 +10,4 @@ This folder contains screenshots of the Java Swing Banking Information System.
 6. Withdraw
 7. Fund Transfer
 8. Transaction History
+9. Update Details
