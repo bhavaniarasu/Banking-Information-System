@@ -11,7 +11,7 @@ The Banking Information System is a Core Java internship project developed using
 
 ## Features
 - User Registration
-- Secure Login
+- Password-based Login
 - Unique Account Number Generation
 - View Account Details
 - Deposit Money
@@ -31,7 +31,7 @@ The Banking Information System is a Core Java internship project developed using
 - `AccountDetailsFrame.java` – Account details interface.
 - `DepositFrame.java` – Deposit operation.
 - `WithdrawFrame.java` – Withdrawal operation.
-- `FundTransferFrame.java` – Fund transfer operation.
+- `FundTransferFrame.java` – Fund transfer interface.
 - `TransactionHistoryFrame.java` – Transaction history interface.
 
 ## How to Run
@@ -49,6 +49,9 @@ Account information and transaction history are stored locally using text files:
 - `transactions.txt`
 
 These files are generated locally when the application runs. They are excluded from GitHub using `.gitignore`.
+
+## Screenshots
+Application screenshots are available in the [`screenshots`](screenshots/) folder.
 
 ## Project Type
 Core Java Internship Project
