@@ -20,7 +20,8 @@ The Banking Information System is a Core Java internship project developed using
 - Transaction History
 - Initial Deposit Management
 - Data Storage Using Text Files
-
+- Update Account Details (Name, Address, Phone Number)
+  
 ## Project Structure
 - `Account.java` – Stores account information.
 - `Bank.java` – Handles banking operations.
@@ -33,6 +34,7 @@ The Banking Information System is a Core Java internship project developed using
 - `WithdrawFrame.java` – Withdrawal operation.
 - `FundTransferFrame.java` – Fund transfer interface.
 - `TransactionHistoryFrame.java` – Transaction history interface.
+- `UpdateAccountFrame.java` – Update account details interface.
 
 ## How to Run
 1. Install Java JDK 8 or later.
